@@ -1,0 +1,65 @@
+version: "v0.4"
+project:
+  name: "A fixed-point-free rotation of a binary regular module"
+  description: >-
+    Consider the eight-dimensional binary regular representation of the elementary
+    abelian group of order eight. Suppose a translation-invariant quadratic form
+    has nonsingular polar form and the span of the four coordinates indexed by
+    a plane is totally isotropic for the polar form. We construct an isometry of
+    order three with no nonzero fixed vector. It commutes with translations in
+    the plane and the other translations conjugate it to its inverse.
+  authors: ["Tomi Blanchard", "Selim Chehimi"]
+  responsible_maintainers: ["Tomi Blanchard"]
+  license: MIT
+classification:
+  arxiv: ["math.GR", "math.RT"]
+  msc2020: ["20C20", "20G40"]
+sources:
+  - title: "The arithmetic rigidity of monstrous moonshine"
+    authors: ["Tomi Blanchard", "Selim Chehimi"]
+    type: manuscript
+    relationship: formalizes
+    location: "Section 89, Proposition 89.3, regular binary module construction"
+    note: >-
+      Companion manuscript, December 2026. The comparison concerns the construction
+      on the eight-dimensional module. It leaves identification of a Monster class
+      and the other steps of the proposition to the written proof.
+status:
+  scope: "The comparison covers the binary rotation lemma only."
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms: ["propext", "Classical.choice", "Quot.sound"]
+  main_results:
+    - declaration: Moonshine.binary_rotation
+      file: Solution.lean
+      sorry_count: 0
+      axioms: ["propext", "Classical.choice", "Quot.sound"]
+      comparator_config: comparator.json
+      literature_dependencies: []
+automation:
+  methods:
+    - method: agent
+      framework: "OpenAI Codex"
+      models: ["OpenAI Codex"]
+      tool_setup: >-
+        AI agents drafted the arguments and formal proofs and performed local
+        builds using Lean 4.38.0-rc2 and Std. The underlying model revisions
+        were not independently recorded for every stage.
+      prompting_notes: >-
+        The authors requested a formal check of the corrected construction
+        and a separately auditable statement.
+  notes: >-
+    The mathematical text and proof code were primarily AI-generated.
+    The statement-only module contains the deliberate Comparator placeholder.
+fidelity:
+  divergences: >-
+    Binary coordinates, the translation action and hypotheses on the form are
+    explicit. The application to the Monster, integral vertex algebras and the
+    classification of subgroups are outside this comparison. Other companion
+    lemmas build separately and are excluded from the comparison.
+review:
+  status: unchecked
+  reviewers: []
+  notes: >-
+    No human checking or understanding of this proof is claimed. Local Lean
+    checks are separate from independent review.

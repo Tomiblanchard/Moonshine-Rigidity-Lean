@@ -1,0 +1,15 @@
+name = "MoonshineRigidity"
+version = "1.0.0"
+defaultTargets = ["Rotation", "Rigidity", "Challenge", "Solution"]
+
+[[lean_lib]]
+name = "Rotation"
+
+[[lean_lib]]
+name = "Rigidity"
+
+[[lean_lib]]
+name = "Challenge"
+
+[[lean_lib]]
+name = "Solution"
